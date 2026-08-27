@@ -1,0 +1,1 @@
+Open index.html in Chrome. Portfolio content is based on the uploaded resume.
